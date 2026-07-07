@@ -1,0 +1,12 @@
+# Ignore uploaded files
+assets/uploads/pdf_hasil/*
+!assets/uploads/pdf_hasil/.gitkeep
+assets/uploads/syarat/*
+!assets/uploads/syarat/.gitkeep
+assets/uploads/tte/*
+!assets/uploads/tte/.gitkeep
+
+# IDE files
+.vscode/
+.DS_Store
+Thumbs.db
